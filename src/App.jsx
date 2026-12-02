@@ -50,9 +50,21 @@ const projects = [
     repo: "https://ashraful-blog-app.onrender.com/sign-in",
     visual: "Blog",
   },
-
   {
     number: "03",
+    name: "Kebab Express",
+    type: "RESTAURANT WEBSITE",
+    description:
+      "A responsive restaurant experience for a Poland-based client, with animated interactions and dynamic menu data.",
+    stack: ["React", "GSAP", "TanStack Query", "REST API"],
+    image: "/kebab.png",
+    tone: "orange",
+    repo: "https://kebab-express.vercel.app/",
+    visual: "kebab",
+  },
+
+  {
+    number: "04",
     name: "The Dental Lounge",
     type: "CLIENT WEB APPLICATION",
     description:
@@ -64,19 +76,7 @@ const projects = [
     repo: "https://github.com/Ashraf-ul-I/TheDentalLounge",
     visual: "dental",
   },
-  {
-    number: "04",
-    name: "Kebab Express",
-    type: "RESTAURANT WEBSITE",
-    description:
-      "A responsive restaurant experience for a Poland-based client, with animated interactions and dynamic menu data.",
-    stack: ["React", "GSAP", "TanStack Query", "REST API"],
-    image:
-      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=85",
-    tone: "orange",
-    repo: "https://github.com/Ashraf-ul-I",
-    visual: "kebab",
-  },
+
   {
     number: "05",
     name: "Outcome-Based Education",
